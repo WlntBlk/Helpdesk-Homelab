@@ -4,25 +4,25 @@ My personal practice lab for learning Windows Server, Active Directory, Microsof
 
 
 
-## What i'm trying to build
+## Prior Experience
+
+### Hardware
+* Built, flashed and setup drivers for 3 separate systems for a client in the past year, parts provided
+* Diagnosed 1 HP Slimline to have a bad ram stick preventing POST, fixed and turned into a Plex media server with access via ssh
+* Currently maintain both daily machine and server
+---
+### Software
+* Have used Oracle VirtualBox for about 5 years now for messing around with linux distros
+* Currently able to use bash to navigate, create/remove directories, kill processes and change permissions, limited knowledge
+* Very limited knowledge of powershell for secure copy (scp) and ssh, limited knowledge
+
+
+## What i'm Building
 * **Virtualization:** Oracle VirtualBox (running virtual computers on my PC)
 * **Server:** Windows Server 2022 (Active Directory & DNS)
 * **Client PC:** Windows 11 laptop/workstation connected to my test network
 * **Cloud:** Microsoft 365 Admin Center & Entra ID
 
 
-# Prior experience
-
-## Hardware
-* Built, flashed and setup drivers for 3 separate systems for a client in the past year, parts provided
-* Diagnosed 1 HP Slimline to have a bad ram stick preventing POST, fixed and turned into a Plex media server with access via ssh
-* I Now maintain both daily machine and server
-
-## Software
-* Have used Oracle VirtualBox for about 5 years now for messing around with linux distros
-* Currently able to use bash to navigate, create/remove directories, kill processes and change permissions, still learning
-* Very limited knowledge of powershell for secure copy (scp) and ssh, still learning
-
-
-# Completed Labs & Notes
+## Completed Labs & Notes
 * Setting up my virtual network and Windows Server — in progress
