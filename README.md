@@ -25,4 +25,7 @@ My personal practice lab for learning Windows Server, Active Directory, Microsof
 
 
 ## Completed Labs & Notes
-* Setting up my virtual network and Windows Server — in progress
+* Configured static IP (`10.0.2.10`), DNS, and promoted Windows Server 2022 to a Domain Controller (`citylab.local`).
+* Structured Organizational Units (OUs) by department (`Administration`, `Finance`, `Public_Works`) and created user accounts with temporary passwords.
+
+![Active Directory Organizational Units and Users](./Active-Directory-Users.png)
