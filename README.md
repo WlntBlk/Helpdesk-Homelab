@@ -14,7 +14,7 @@ My personal practice lab for learning Windows Server, Active Directory, Microsof
 ### Software
 * Have used Oracle VirtualBox for about 5 years now for messing around with linux distros
 * Currently able to use bash to navigate, create/remove directories, kill processes and change permissions, limited knowledge
-* Very limited knowledge of powershell for secure copy (scp) and ssh, limited knowledge
+* Very limited knowledge of powershell for secure copy (scp) and ssh
 
 
 ## What i'm Building
