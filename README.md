@@ -17,7 +17,7 @@ My personal practice lab for learning Windows Server, Active Directory, Microsof
 * Very limited knowledge of powershell for secure copy (scp) and ssh
 
 
-## What i'm Building
+## What I'm Building
 * **Virtualization:** Oracle VirtualBox (running virtual computers on my PC)
 * **Server:** Windows Server 2022 (Active Directory & DNS)
 * **Client PC:** Windows 11 laptop/workstation connected to my test network
