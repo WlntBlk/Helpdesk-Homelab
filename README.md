@@ -20,7 +20,7 @@ My personal practice lab for learning Windows Server, Active Directory, Microsof
 ## What I'm Building
 * **Virtualization:** Oracle VirtualBox (running virtual computers on my PC)
 * **Server:** Windows Server 2022 (Active Directory & DNS)
-* **Client PC:** Windows 11 laptop/workstation connected to my test network
+* **Client PC:** Windows 10 laptop/workstation connected to my test network
 * **Cloud:** Microsoft 365 Admin Center & Entra ID
 
 
